@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f8f9fa;
+    line-height: 2;
+}
+header{ background-color: floralwhite;
+    padding: 1.5rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0, 0,0,3);
+    text-align: center;
+    display: inline-block;
+}
+header h1{
+    font-size: 2rem;
+    color: #d8780b;
+    font: weight 700px;
+    text-align: justify;
+     font-size: 52px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: 9px solid;
+    background-color: #f8f9fa;
+    border-radius: 15pt;
+    padding-left: 350px;
+}
+
+header p{
+    font-size: 1rem;
+    color: rgba(10, 71, 99, 0.925);
+    margin-top: 2px;
+    text-align: center;
+    padding: 5px;
+    text-align: left;
+    font-size: 26px;
+    color: red;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav a{
+    font-size: 2rem;
+    padding: 0.5rem 0.5rem;
+    border-radius: 5px;
+    transition:all;
+}
+footer{
+    text-align:center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(253, 141, 4);
+}
+main{
+    margin: 10px;
+    padding: 15px;
+    text-align: center;
+    background-color: bisque;
+}
+main section h1{
+    color: rgb(253, 141, 4);
+    text-decoration: indianred;
+    text-decoration: underline;
+}
+main section h2{
+    color: red;
+}
+main section p{
+    font-size: 22px;
+}
+main section ul{
+    font-size: large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+main h2{
+    color: red;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+main h1{
+    color: #d8780b;
+    text-decoration: underline;
+}
+main p{
+    font-size: 20px;
+}
+main h3{
+    color: royalblue;
+    font-size: 22px;
+}
+nav a:hover{
+    color: rgb(253, 141, 4);
+}
+#PDG{
+    font-size: 14px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+form p input:hover{
+    border-radius: 5px;
+    color: blue;
+    border-color: navy;
+    padding: 10px;
+}
+form p button{
+    border-radius: 5px;
+    background-color: aqua;
+    margin: 10px;
+    padding:10px ;
+}
+form p button:hover{
+    background-color: rgb(0, 255, 81);
+}
